@@ -103,18 +103,7 @@ toxic-comment-classifier/
 
 ## 🚀 Getting Started & Execution
 
-### 1. Environment Setup
-
-Create and activate the Python virtual environment:
-
-```powershell
-cd C:\Users\Sairam\.gemini\antigravity\scratch\toxic-comment-classifier
-uv venv .venv --python 3.12
-.venv\Scripts\activate
-uv pip install -r requirements.txt
-```
-
-### 2. End-to-End Pipeline Execution
+### 1. End-to-End Pipeline Execution
 
 To re-run the complete training, threshold tuning, and fairness audit pipeline:
 
@@ -122,7 +111,7 @@ To re-run the complete training, threshold tuning, and fairness audit pipeline:
 python run_pipeline.py
 ```
 
-### 3. Launching the Web Dashboard (FastAPI)
+### 2. Launching the Web Dashboard (FastAPI)
 
 The web dashboard is styled with pastel light colors by default and includes an instantaneous dark mode toggle:
 
@@ -138,7 +127,7 @@ Open **[http://127.0.0.1:8000](http://127.0.0.1:8000)** in your browser.
 - **Evaluation Benchmark**: Detailed confusion matrices and per-category ROC-AUC charts.
 - **Deployment Brief**: Executive summary tailored for platform Trust & Safety teams.
 
-### 4. Launching the Gradio Demonstration
+### 3. Launching the Gradio Demonstration
 
 To run the Gradio interface specified in Proposal Section 5.6:
 
